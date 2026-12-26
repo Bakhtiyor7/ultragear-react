@@ -78,5 +78,21 @@
   },
   "devDependencies": {
     "@types/react-slick": "^0.23.12"
+  },
+  "overrides": {
+    "domutils": "^4.1.0",
+    "renderkid": {
+      "css-select": "^7.0.0"
+    },
+    "postcss-svgo": {
+      "svgo": {
+        "css-select": "^7.0.0"
+      }
+    }
+  },
+  "resolutions": {
+    "domutils": "^4.1.0",
+    "**/renderkid/css-select": "^7.0.0",
+    "**/postcss-svgo/**/css-select": "^7.0.0"
   }
 }
